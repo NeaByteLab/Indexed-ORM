@@ -1,0 +1,71 @@
+{
+  "name": "@neabyte/indexed-orm",
+  "version": "0.1.0",
+  "description": "Async IndexedDB ORM, lightweight, and ready for modern runtimes",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.cjs",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "unbuild --minify",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "rm -rf dist && npm run build"
+  },
+  "keywords": [
+    "async-js",
+    "browser-storage",
+    "cdn",
+    "client-side-database",
+    "deno",
+    "esm",
+    "esm-sh",
+    "frontend",
+    "indexeddb",
+    "javascript",
+    "jsr",
+    "local-storage",
+    "modern-javascript",
+    "offline-first",
+    "open-source",
+    "orm",
+    "typescript",
+    "web-api",
+    "web-development",
+    "web-standards"
+  ],
+  "devDependencies": {
+    "unbuild": "^3.6.1"
+  },
+  "author": {
+    "name": "NeaByteLab",
+    "email": "me@neabyte.com",
+    "url": "https://github.com/NeaByteLab"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NeaByteLab/Indexed-ORM.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NeaByteLab/Indexed-ORM/issues"
+  },
+  "homepage": "https://github.com/NeaByteLab/Indexed-ORM#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

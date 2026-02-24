@@ -1,4 +1,4 @@
-# Indexed-ORM [![Module type: Deno/ESM](https://img.shields.io/badge/module%20type-deno%2Fesm-brightgreen)](https://github.com/NeaByteLab/Indexed-ORM) [![JSR](https://jsr.io/badges/@neabyte/indexed-orm)](https://jsr.io/@neabyte/indexed-orm) [![CI](https://github.com/NeaByteLab/Indexed-ORM/actions/workflows/ci.yaml/badge.svg)](https://github.com/NeaByteLab/Indexed-ORM/actions/workflows/ci.yaml) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+# Indexed-ORM [![Module type: Deno/ESM](https://img.shields.io/badge/module%20type-deno%2Fesm-brightgreen)](https://github.com/NeaByteLab/Indexed-ORM) [![npm version](https://img.shields.io/npm/v/@neabyte/indexed-orm.svg)](https://www.npmjs.org/package/@neabyte/indexed-orm) [![JSR](https://jsr.io/badges/@neabyte/indexed-orm)](https://jsr.io/@neabyte/indexed-orm) [![CI](https://github.com/NeaByteLab/Indexed-ORM/actions/workflows/ci.yaml/badge.svg)](https://github.com/NeaByteLab/Indexed-ORM/actions/workflows/ci.yaml) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Async IndexedDB ORM, lightweight, and ready for modern runtimes.
 
@@ -8,6 +8,12 @@ Async IndexedDB ORM, lightweight, and ready for modern runtimes.
 
 ```bash
 deno add jsr:@neabyte/indexed-orm
+```
+
+### npm
+
+```bash
+npm install @neabyte/indexed-orm
 ```
 
 ### CDN (browser / any ESM)
